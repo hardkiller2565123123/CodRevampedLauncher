@@ -1,0 +1,2 @@
+# CodRevampedLauncher
+Launcher for CodRevamped
