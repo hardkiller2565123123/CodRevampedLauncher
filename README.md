@@ -1,4 +1,4 @@
-# Iw8x Emulator
+# CodRevampedLauncher
 
 A community-driven client and server for Call of Duty, developed as part of the **CodRevamped** preservation project.
 
