@@ -11,7 +11,7 @@ The project will become open source soon.
 | Modern Warfare (2019) | 8.69 | Steam | 🟢 Playable Private Match Only |
 | Modern Warfare (2019) | 1.45 | Battle.net | 🟠 In Development |
 | Modern Warfare (2019) | 1.20 | Battle.net | 🟠 In Development |
-| Black Ops Cold War | Retail | Steam | 🟠 In menus |
+| Black Ops Cold War | Retail | Steam | 🟢 Playable Private Match Only |
 
 ## Features
 
