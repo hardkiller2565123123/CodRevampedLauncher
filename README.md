@@ -24,7 +24,7 @@ The project will become open source soon.
  
 ## Installation
 
-1. Download the launcher files from the Downloads section.
+1. Download the launcher files from the Release Page.
 2. Extract the files and run the launcher executable.
 3. Select your game installation path.
 4. Press **Launch**.
